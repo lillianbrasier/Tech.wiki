@@ -1,7 +1,7 @@
 DNS (Domain Name System) is the equivalent of a GPS used for our computers. DNS works by translating easily understood domain names like www.example.com, into IP addresses which act as precise numerical coordinates. Where a GPS translates destination locations unto latitude and longitude for navigation, DNS does the same with human-readable domain names into numerical IP addresses to allow computers the ability to communicate with each other. 
 
 ### **How does DNS work?**
-1. **Your Computer Asks for Directions (DNS Query):** The first thing a computer will do after you enter a domain name is check its memory (cache), to see if it has the IP address for the typed domain name stored from a previous visit. 
+1. **Your Computer Asks for Directions (DNS Query):** The first thing a computer will do after you enter a domain name is check its memory (cache), to see if it has the IP address for the typed domain name from a previous visit. 
 2. **The DNS Resolver Checks its Map (Recursive Lookup):** The Resolver first checks its own cache to see if the requested domain name's IP address is already stored there. If not, a journey through the DNS hierarchy begins. The Resolver asks the root name server, which acts as a librarian for internet.
 3. **Root Name Server Points the Way:** The root server isn't aware of the exact address, but knows the Top-Level Domain (TLD) name server does, which is responsible for the ending of a domain (e.g, .com, .org). So in all, the root name server points the Resolver in the right direction.
 4. **TLD Name Server Narrows It Down:** The TLD name server acts as a regional map, knowing exactly which authoritative name server is responsible for the specific domain you're looking for (e.g., example.com) and sends the resolver there.
