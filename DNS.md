@@ -9,3 +9,15 @@ DNS (Domain Name System) is the equivalent of a GPS used for our computers. DNS 
 6. **The DNS Resolver Returns the Information:** the resolver receives the IP address from the authoritative name server before sending it back to the computer. The IP address is then cached to the resolvers memory for a while. 
 7. **Your Computer Connects:** With the received IP address, your computer can connect directly to the web server hosting the website, and you can start browsing.
 
+### What is a host file?
+The host file is a text file that can be used to map hostnames to IP addresses. This method bypasses the DNS process, allowing a manual method of domain name resolution. The hosts file is located in _C:\Windows\System32\drivers\etc\hosts_ on Windows and in _/etc/hosts_ on Linux and MacOS. 
+
+### What are DNS Zones?
+
+Zones: An area of administrative control of a portion of the DNS namespace. For example, if we had a zone for example.com, inside the zone we're going to have a number of records.
+* Records: Entries or rows in the database that provide data.
+* Resource Record Set: There's multiple records with the same name but different values. Two records with the same label/name is considered a resource record set. 
+* Nameserver record: delegates the zone to another group, creating a redirection to a subzone. If someone does a look up for a record inside this subzone, it will first go to the main zone before being redirected to the subzone. 
+* Type: The type is usually 'IN'
+* Record Type: A
+* IP address: 9.9.9.9
