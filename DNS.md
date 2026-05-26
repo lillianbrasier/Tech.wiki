@@ -14,10 +14,38 @@ The host file is a text file that can be used to map hostnames to IP addresses. 
 
 ### What are DNS Zones?
 
-Zones: An area of administrative control of a portion of the DNS namespace. For example, if we had a zone for example.com, inside the zone we're going to have a number of records.
-* Records: Entries or rows in the database that provide data.
-* Resource Record Set: There's multiple records with the same name but different values. Two records with the same label/name is considered a resource record set. 
-* Nameserver record: delegates the zone to another group, creating a redirection to a subzone. If someone does a look up for a record inside this subzone, it will first go to the main zone before being redirected to the subzone. 
-* Type: The type is usually 'IN'
-* Record Type: A
-* IP address: 9.9.9.9
+**Zones:** An area of administrative control of a portion of the DNS namespace. For example, if we had a zone for example.com, inside the zone we're going to have a number of records.
+
+An example of a zone for example.com:
+
+<img width="613" height="468" alt="image" src="https://github.com/user-attachments/assets/676d3ef0-0cc2-4f87-acfc-2212d8f1e933" />
+<br><br>
+
+**Records:** Entries or rows in the database that provide data. Is also referred to as a text-based instruction within a zone file that dictates how domain requests are handled.
+
+**Fields:** The fields inside a record consist of a Name, TTL, Class, Type, and RDATA.
+* **Name (Owner):** The specific host or fully qualified domain name (FQDN) the record belongs to (e.g., www or @ for the root apex.)
+* **TTL (Time-To-Live):** The duration (in seconds) that a DNS resolver or server is allowed to cache the record before fetching an updated version.
+* **Class:** The second part of a record. There are a number of classes defined but the only one ever really used is IN which stands for internet. 
+* **Type:** Dictates the format and purpose of the data inside a DNS zone. It tells servers how to interpret the record—whether it points to an IP address, routes email, or provides security.
+  * **A (Address):** Maps a hostname to an IPv4 address (e.g., pointing example.com to 93.184.216.34).
+  * **AAAA (Quad-A):** Maps a hostname to an IPv6 address.
+  * **CNAME (Canonical Name):** Points an alias name to the true (canonical) hostname, instead of an IP address.
+  * **MX (Mail Exchange):** Directs email to the mail servers responsible for accepting messages on behalf of your domain.
+* **Value:** The destination or specific piece of information a record points to within a zone. The value can be an IP address, a domain name, or a plain text string.
+
+**Resource Record Set:** A name used to describe when there are multiple records with the same name but each hold different values. 
+
+**Nameserver record:** Delegates the zone to another group, creating a redirection to a subzone. If someone does a lookup for a record that is held inside this subzone, it will first go to the main zone before being redirected to the subzone. 
+
+### DNS terms by Hack the Box
+
+DNS Concepts:
+
+<img width="1018" height="713" alt="image" src="https://github.com/user-attachments/assets/079caf5f-dadf-4a14-ba49-fd7e859410a5" />
+<br><br>
+
+DNS Records:
+
+<img width="683" height="756" alt="image" src="https://github.com/user-attachments/assets/fed22c4c-37cb-4131-ba60-927decb61f2b" />
+
