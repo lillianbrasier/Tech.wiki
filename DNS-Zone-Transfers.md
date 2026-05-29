@@ -1,6 +1,6 @@
 A DNS zone is a specific, manageable portion of the Domain Name System (DNS) namespace. It acts as an administrative space, allowing an organization or administrator to control specific domain names, subdomains, and their routing rules without managing the entire global DNS structure. A DNS zone transfer is essentially a wholesale copy of all DNS records within a zone (a domain and its subdomains) from one name server to another. 
 
-**Zone Transfer Process:**
+### **Zone Transfer Process:**
 
 <img width="860" height="546" alt="image" src="https://github.com/user-attachments/assets/90266f48-740e-4582-9d96-4089d64d2598" />
 
@@ -10,12 +10,12 @@ A DNS zone is a specific, manageable portion of the Domain Name System (DNS) nam
 * **Zone Transfer Complete:** Once all records have been transmitted, the primary server signals the end of the zone transfer. This notification informs the secondary server that it has received a complete copy of the zone data.
 * **Acknowledgement (ACK):** The secondary server sends an acknowledgement message to the primary server, confirming the successful receipt and processing of the zone data. This completes the zone transfer process.
 
-**What Zone Transfers Reveal:** 
+### **What Zone Transfers Reveal:** 
 * **Subdomains:** A complete list of subdomains, many of which might not be linked from the main website or easily discoverable through other means. These hidden subdomains could host development servers, staging environments, administrative panels, or other sensitive resources.
 * **IP Addresses:** The IP addresses associated with each subdomain, providing potential targets for further reconnaissance or attacks.
 * **Name Server Records:** Details about the authoritative name servers for the domain, revealing the hosting provider and potential misconfigurations.
 
-**An example of a DNS Zone Transfer with the _dig_ command:**
+### **An example of a DNS Zone Transfer with the _dig_ command:**
 
 <img width="497" height="50" alt="image" src="https://github.com/user-attachments/assets/ac3a283f-8312-4b81-8952-7ed216c7ad5a" />
 
