@@ -8,6 +8,12 @@ Subdomain enumeration is a critical reconnaissance technique used to expand an a
 
    To preform active subdomain enumeration the user must directly interact with the target domain's DNS servers to uncover subdomains. A common method used is brute-force enumeration, where the user will systematically test a list of potential subdomain names against the target domain. Tools like dnsenum, ffuf, and gobuster can automate this process. 
 
+   **The process of Subdomain Brute-Force Enumeration can be broken down into 4 steps:**
+   * **Wordlist Selection:** The process begins with selecting a wordlist containing potential subdomain names.
+   * **Iteration and Querying:** A script or tool iterates through the wordlist, appending each word or phrase to the main domain (e.g., example.com) to      create potential subdomain names (e.g., dev.example.com, staging.example.com).
+   * **DNS Lookup:** A DNS query is performed for each potential subdomain to check if it resolves to an IP address. This is typically done using the A or   AAAA record type.
+   * **Filtering and Validation:** If a subdomain resolves successfully, it's added to a list of valid subdomains. Further validation steps might be taken   to confirm the subdomain's existence and functionality (e.g., by attempting to access it through a web browser).
+
 2. **Passive Subdomain Enumeration**
 
    This relies on external sources of information to discover subdomains without directly querying the target's DNS servers.
