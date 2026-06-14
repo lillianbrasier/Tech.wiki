@@ -1,3 +1,13 @@
+# Filtering options
+
+* **-s:** Include only responses with the specified status codes (comma-separated).
+    * **Example:** You're looking for redirects, so you filter for codes 301,302,307
+* **-b:** Exclude responses with the specified status codes (comma-separated).
+    * **Example:** The server returns many 404 errors. Exclude them with -b 404
+* **--exclude-length**: Exclude responses with specific content lengths (comma-separated, supports ranges).
+    * **Example:** You're not interested in 0-byte or 404-byte responses, so use --exclude-length 0,404
+
+
 # Fuzzing
 
 ### Fuzzing vhosts
